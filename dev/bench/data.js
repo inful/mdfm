@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797217421069,
+  "lastUpdate": 1797822179565,
   "repoUrl": "https://github.com/inful/mdfm",
   "entries": {
     "mdfm Go Benchmarks": [
@@ -7026,6 +7026,196 @@ window.BENCHMARK_DATA = {
             "value": 261,
             "unit": "allocs/op",
             "extra": "24988 times\n4 procs"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Jone Marius Vignes",
+            "username": "inful",
+            "email": "inful@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "Jone Marius Vignes",
+            "username": "inful",
+            "email": "inful@users.noreply.github.com"
+          },
+          "id": "349d542d07cd5ecacec23312c318672490ba8719",
+          "message": "test: update the linux write-failure test for the new restore parameter",
+          "timestamp": "2026-10-22T20:56:26Z",
+          "url": "https://github.com/inful/mdfm/commit/349d542d07cd5ecacec23312c318672490ba8719"
+        },
+        "date": 1797822178650,
+        "tool": "go",
+        "benches": [
+          {
+            "name": "BenchmarkParse",
+            "value": 7422,
+            "unit": "ns/op\t    9208 B/op\t      78 allocs/op",
+            "extra": "154312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParse - ns/op",
+            "value": 7422,
+            "unit": "ns/op",
+            "extra": "154312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParse - B/op",
+            "value": 9208,
+            "unit": "B/op",
+            "extra": "154312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParse - allocs/op",
+            "value": 78,
+            "unit": "allocs/op",
+            "extra": "154312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseLarge",
+            "value": 34342,
+            "unit": "ns/op\t   23491 B/op\t     323 allocs/op",
+            "extra": "34833 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseLarge - ns/op",
+            "value": 34342,
+            "unit": "ns/op",
+            "extra": "34833 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseLarge - B/op",
+            "value": 23491,
+            "unit": "B/op",
+            "extra": "34833 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseLarge - allocs/op",
+            "value": 323,
+            "unit": "allocs/op",
+            "extra": "34833 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetAndBytes",
+            "value": 18115,
+            "unit": "ns/op\t   38085 B/op\t     158 allocs/op",
+            "extra": "66201 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetAndBytes - ns/op",
+            "value": 18115,
+            "unit": "ns/op",
+            "extra": "66201 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetAndBytes - B/op",
+            "value": 38085,
+            "unit": "B/op",
+            "extra": "66201 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetAndBytes - allocs/op",
+            "value": 158,
+            "unit": "allocs/op",
+            "extra": "66201 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkBytesOnly",
+            "value": 5567,
+            "unit": "ns/op\t   16736 B/op\t      34 allocs/op",
+            "extra": "203229 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkBytesOnly - ns/op",
+            "value": 5567,
+            "unit": "ns/op",
+            "extra": "203229 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkBytesOnly - B/op",
+            "value": 16736,
+            "unit": "B/op",
+            "extra": "203229 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkBytesOnly - allocs/op",
+            "value": 34,
+            "unit": "allocs/op",
+            "extra": "203229 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetMany",
+            "value": 42835,
+            "unit": "ns/op\t  129058 B/op\t     470 allocs/op",
+            "extra": "28089 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetMany - ns/op",
+            "value": 42835,
+            "unit": "ns/op",
+            "extra": "28089 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetMany - B/op",
+            "value": 129058,
+            "unit": "B/op",
+            "extra": "28089 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetMany - allocs/op",
+            "value": 470,
+            "unit": "allocs/op",
+            "extra": "28089 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMutate",
+            "value": 12028,
+            "unit": "ns/op\t   26608 B/op\t     113 allocs/op",
+            "extra": "103736 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMutate - ns/op",
+            "value": 12028,
+            "unit": "ns/op",
+            "extra": "103736 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMutate - B/op",
+            "value": 26608,
+            "unit": "B/op",
+            "extra": "103736 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMutate - allocs/op",
+            "value": 113,
+            "unit": "allocs/op",
+            "extra": "103736 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetComplex",
+            "value": 35364,
+            "unit": "ns/op\t   71872 B/op\t     261 allocs/op",
+            "extra": "32670 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetComplex - ns/op",
+            "value": 35364,
+            "unit": "ns/op",
+            "extra": "32670 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetComplex - B/op",
+            "value": 71872,
+            "unit": "B/op",
+            "extra": "32670 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSetComplex - allocs/op",
+            "value": 261,
+            "unit": "allocs/op",
+            "extra": "32670 times\n4 procs"
           }
         ]
       }
